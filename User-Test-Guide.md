@@ -10,6 +10,8 @@ Java and libgmp detailed installation steps, please refer to [FUSION DCRM Verifi
 
 ## 1. Run the program
 
+Download the program from https://github.com/FUSIONFoundation/dcrm/releases/download/v2.0/FUSIONDCRM.jar
+
     $ java -jar FUSIONDCRM.jar
 
 ## 2. Input the number of Supreme Nodes
