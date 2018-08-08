@@ -37,4 +37,48 @@ If you  want to ask some developing questions about FUSION, you can join us from
 
 ## License
 
-The fusion-dcrm project is licensed under the [GNU Lesser General Public License v3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html).
+The fusion-dcrm-java project is licensed under the [GNU Lesser General Public License v3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html).
+
+The following open source projects are referenced in the program.
+
+- EthereumJ (GNU Lesser General Public License v3.0)
+
+    https://github.com/ethereum/ethereumj
+
+    https://github.com/ethereum/ethereumj/blob/develop/LICENSE
+
+- JNA GMP (Apache License 2.0)
+
+    https://github.com/square/jna-gmp
+
+    https://github.com/square/jna-gmp/blob/master/LICENSE.txt
+
+- Bouncy Castle Crypto Package For Java
+
+    https://github.com/bcgit/bc-java
+
+    https://github.com/bcgit/bc-java/blob/master/LICENSE.html
+
+- log4j (Apache License 2.0)
+
+    https://github.com/apache/log4j
+
+    https://github.com/apache/log4j/blob/trunk/LICENSE
+
+- JNA
+
+    https://github.com/java-native-access/jna
+
+    https://github.com/java-native-access/jna/blob/master/LICENSE
+
+- Commons-Lang (Apache License 2.0)
+
+    https://github.com/apache/commons-lang
+
+    https://github.com/apache/commons-lang/blob/master/LICENSE.txt
+
+- JPBC(GNU Lesser General Public License v3.0)
+
+    http://gas.dia.unisa.it/projects/jpbc/index.html
+
+    http://gas.dia.unisa.it/projects/jpbc/license.html#.W2m1-SgzZPY
