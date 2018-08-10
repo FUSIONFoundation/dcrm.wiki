@@ -82,3 +82,10 @@ The following open source projects are referenced in the program.
     http://gas.dia.unisa.it/projects/jpbc/index.html
 
     http://gas.dia.unisa.it/projects/jpbc/license.html#.W2m1-SgzZPY
+
+- ThresholdECDSA(Apache License 2.0)
+
+    https://github.com/citp/ThresholdECDSA/
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
